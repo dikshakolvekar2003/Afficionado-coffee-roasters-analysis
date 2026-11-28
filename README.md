@@ -17,6 +17,7 @@ Excel,Power Query (cleaning), Power BI with DAX (analysis and dashboard).
 
 ## Files
 - the .pbix file: the Power BI dashboard (open it in Power BI Desktop)
-- the Excel file: the dataset
 - the research paper PDF and the executive summary PDF
 - the dashboard pdf.
+
+**The dataset was provided by Unified Mentor and is not included here**
