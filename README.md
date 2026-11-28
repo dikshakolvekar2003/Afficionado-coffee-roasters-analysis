@@ -19,4 +19,4 @@ Excel,Power Query (cleaning), Power BI with DAX (analysis and dashboard).
 - the .pbix file: the Power BI dashboard (open it in Power BI Desktop)
 - the Excel file: the dataset
 - the research paper PDF and the executive summary PDF
-- the screenshots images: the three dashboard pages.
+- the dashboard pdf.
