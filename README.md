@@ -22,8 +22,7 @@ Excel,Power Query (cleaning), Power BI with DAX (analysis and dashboard).
 
 **The dataset was provided by Unified Mentor and is not included here**
 
-**Download the Power BI dashboard file (.pbix)**
-https://github.com/dikshakolvekar2003/Afficionado-coffee-roasters-analysis/raw/main/Afficionado_coffee_roaster_dashboard.pbix
+[Download the Power BI dashboard file (.pbix)](https://github.com/dikshakolvekar2003/Afficionado-coffee-roasters-analysis/raw/main/Afficionado_coffee_roaster_dashboard.pbix)
 
 ## Project explanation video
 <iframe src="https://drive.google.com/file/d/14zz1sEnAypWsI3zC3KPMjtsMHc0ZEVat/preview" width="640" height="360" allow="autoplay"></iframe>
